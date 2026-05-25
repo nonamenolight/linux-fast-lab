@@ -1,0 +1,9 @@
+/var/log/linux-fast-lab-demo/*.log {
+    daily
+    rotate 7
+    compress
+    missingok
+    notifempty
+    copytruncate
+}
+
